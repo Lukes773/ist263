@@ -1,0 +1,10 @@
+/* Stand-in for the animate.css from the Blackboard practice file.
+   If you already have the original, keep yours and delete this one. */
+body { font-family: Arial, sans-serif; text-align: center; }
+img { width: 200px; height: auto; margin: 10px; cursor: pointer; }
+img:hover { animation: wiggle 0.5s ease-in-out; }
+@keyframes wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-8deg); }
+    75% { transform: rotate(8deg); }
+}

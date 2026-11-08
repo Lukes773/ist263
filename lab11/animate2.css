@@ -1,0 +1,10 @@
+/* Stand-in for animate2.css (different animation for the preview file). */
+body { font-family: Arial, sans-serif; text-align: center; }
+.container { justify-content: center; }
+img { width: 200px; height: auto; margin: 10px; cursor: pointer; }
+img:hover { animation: bounce 0.6s ease-in-out; }
+#messages { font-size: 1.5em; margin-top: 20px; min-height: 1.5em; }
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
